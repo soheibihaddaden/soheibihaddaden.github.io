@@ -1,10 +1,10 @@
 # Mon Portfolio
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node.js-18.x-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-5-purple?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![npm](https://img.shields.io/badge/npm-9.x-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/)
+[![Node.js](https://img.shields.io/badge/Node.js-20.19%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-7-purple?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![npm](https://img.shields.io/badge/npm-10.x-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
 ---
@@ -20,7 +20,7 @@ Mon Portfolio est une application React/Vite qui présente mon profil, mon expé
 
 ## Stack et dépendances
 
-- **React 18** + **Vite** pour le bundling et le Hot Module Replacement.
+- **React 19** + **Vite 7** (Node.js 20.19 ou plus récent) pour le bundling et le Hot Module Replacement.
 - **React i18next maison** via un simple dictionnaire (`src/i18n.js`).
 - **CSS vanilla** (fichier unique `src/global.css`) + polices Google Fonts.
 - **FormSubmit** pour la soumission du formulaire sans backend (`VITE_FORM_ENDPOINT`).
@@ -91,7 +91,7 @@ Le dossier `dist/` sera généré avec les assets optimisés.
          - uses: actions/checkout@v4
          - uses: actions/setup-node@v4
            with:
-             node-version: 18
+             node-version: 22
          - run: npm ci
          - run: npm run build
          - name: Deploy
